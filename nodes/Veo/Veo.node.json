@@ -1,0 +1,13 @@
+{
+	"node": "n8n-nodes-veo.veo",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["AI", "Media"],
+	"resources": {
+		"primaryDocumentation": [
+			{
+				"url": "https://ai.google.dev/gemini-api/docs/video"
+			}
+		]
+	}
+}
